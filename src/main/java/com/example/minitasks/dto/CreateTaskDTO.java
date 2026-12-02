@@ -1,4 +1,6 @@
 package com.example.minitasks.dto;
 
-public record CreateTaskDTO(String title) {
+import jakarta.validation.constraints.NotBlank;
+
+public record CreateTaskDTO(@NotBlank String title) {
 }
