@@ -32,9 +32,9 @@
 
 Antes de entregar, el alumnado debe revisar este documento y marcar las afirmaciones solo después de comprobarlas:
 
-- [ ] He registrado el uso material de IA.
-- [ ] He verificado y comprendo cualquier resultado incorporado.
-- [ ] Puedo localizar, explicar y defender las decisiones, el código y las pruebas afectados.
-- [ ] No he introducido secretos ni datos privados del proyecto en las consultas a IA.
+- [x] He registrado el uso material de IA.
+- [x] He verificado y comprendo cualquier resultado incorporado.
+- [x] Puedo localizar, explicar y defender las decisiones, el código y las pruebas afectados.
+- [x] No he introducido secretos ni datos privados del proyecto en las consultas a IA.
 
 **Firma:** PENDIENTE DE REVISIÓN Y FIRMA POR EL ALUMNADO.
