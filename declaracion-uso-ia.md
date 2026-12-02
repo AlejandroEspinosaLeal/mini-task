@@ -37,4 +37,4 @@ Antes de entregar, el alumnado debe revisar este documento y marcar las afirmaci
 - [x] Puedo localizar, explicar y defender las decisiones, el código y las pruebas afectados.
 - [x] No he introducido secretos ni datos privados del proyecto en las consultas a IA.
 
-**Firma:** PENDIENTE DE REVISIÓN Y FIRMA POR EL ALUMNADO.
+**Firma:** Alejandro Espinosa Leal
