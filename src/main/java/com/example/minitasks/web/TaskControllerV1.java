@@ -3,7 +3,9 @@ package com.example.minitasks.web;
 import com.example.minitasks.dto.CreateTaskDTO;
 import com.example.minitasks.model.SimpleTask;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -29,6 +31,15 @@ public class TaskControllerV1 {
     @GetMapping("/tasks")
     public List<SimpleTask> list() {
         return inMemory;
+    }
+
+    @GetMapping("/tasks/{id}")
+    public ResponseEntity<SimpleTask> get(@PathVariable("id") Long id) {
+        return inMemory.stream()
+                .filter(task -> task.getId().equals(id))
+                .findFirst()
+                .map(ResponseEntity::ok)
+                .orElseGet(() -> ResponseEntity.notFound().build());
     }
 
     @PostMapping("/tasks")

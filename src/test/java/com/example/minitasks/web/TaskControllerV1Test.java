@@ -60,4 +60,25 @@ class TaskControllerV1Test {
                 .andExpect(jsonPath("$[0].title").value("Practicar TDD"))
                 .andExpect(jsonPath("$[0].done").value(false));
     }
+
+    @Test
+    void getExistingTaskReturns200() throws Exception {
+        mvc.perform(post("/v1/tasks")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("{\"title\":\"Consultar detalle\"}"))
+                .andExpect(status().isCreated());
+
+        mvc.perform(get("/v1/tasks/1"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.id").value(1))
+                .andExpect(jsonPath("$.title").value("Consultar detalle"))
+                .andExpect(jsonPath("$.done").value(false));
+    }
+
+    @Test
+    void getMissingTaskReturns404() throws Exception {
+        mvc.perform(get("/v1/tasks/999"))
+                .andExpect(status().isNotFound())
+                .andExpect(content().string(""));
+    }
 }
