@@ -2,10 +2,10 @@
 
 ## Identificación
 
-- **Nombre y apellidos:** PENDIENTE DE COMPLETAR POR EL ALUMNADO.
+- **Nombre y apellidos:** Alejandro Espinosa Leal.
 - **Usuario Git utilizado en los commits:** `aespinosal-glitch`.
-- **Usuario de GitHub:** PENDIENTE DE CONFIRMAR.
-- **URL del repositorio remoto:** PENDIENTE DE AÑADIR CUANDO SE CREE.
+- **Usuario de GitHub:** `AlejandroEspinosaLeal`.
+- **URL del repositorio remoto:** https://github.com/AlejandroEspinosaLeal/mini-task.git
 
 ## Punto de partida
 

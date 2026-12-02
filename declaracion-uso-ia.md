@@ -5,7 +5,7 @@
 | Campo | Respuesta |
 |---|---|
 | Ejercicio/Proyecto | Mini Spring Boot Tasks — sesiones 1, 2 y 3 |
-| Alumno/a | PENDIENTE DE COMPLETAR |
+| Alumno/a | Alejandro Espinosa Leal |
 | Fecha | 2026-12-02 |
 | ¿Se ha usado IA? | Sí |
 | Herramientas | OpenCode con el modelo Kimi K3.1 Pro |
