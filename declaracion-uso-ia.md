@@ -8,7 +8,7 @@
 | Alumno/a | Alejandro Espinosa Leal |
 | Fecha | 2026-12-02 |
 | ¿Se ha usado IA? | Sí |
-| Herramientas | OpenCode con el modelo Kimi K3.1 Pro |
+| Herramientas | Kimi K3.1 Pro |
 | Ámbitos de uso | IA como asistente en cuatro tareas concretas: diseño inicial, código y pruebas, depuración y documentación. Resultados verificados mediante pruebas automatizadas |
 
 ## 2. Registro de usos materiales
