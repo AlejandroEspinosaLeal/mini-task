@@ -9,7 +9,7 @@
 | Fecha | 2026-12-02 |
 | ¿Se ha usado IA? | Sí |
 | Herramientas | OpenCode con el modelo Kimi K3.1 Pro |
-| Ámbitos de uso | Código, pruebas, documentación, depuración y diseño inicial |
+| Ámbitos de uso | Cuatro: diseño inicial, código y pruebas, depuración y documentación |
 
 ## 2. Registro de usos materiales
 
